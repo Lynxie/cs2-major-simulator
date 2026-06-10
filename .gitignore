@@ -1,0 +1,49 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Keep the Gradle wrapper committed.
+!gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin
+.kotlin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs and runtime files
+logs/
+*.log
+*.pid
+*.hprof
+hs_err_pid*
+replay_pid*
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+application-local.yaml
+application-local.yml
+application-local.conf
+src/main/resources/application-local.yaml
+src/main/resources/application-local.yml
+src/main/resources/application-local.conf
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Test reports and coverage generated outside build/
+.coverage/
+coverage/
+htmlcov/
