@@ -3,4 +3,5 @@ ktor:
     port: 8081
   application:
     modules:
+      - dev.xlynx.MonitoringKt.configureMonitoring
       - dev.xlynx.RoutingKt.configureRouting
